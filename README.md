@@ -87,12 +87,14 @@ generating attendance reports.
 
 ---
 ## Current Status
-Project initialization completed.
+<ol>
+  <li>Project initialization completed.</li>
+  <li>Attendance recording and filter of absentee students (<75%) implemented.</li>
+</ol>
 ---
 ## Future Improvements
 <ol>
     <li>Student registration</li>
-    <li>Attendance management</li>
     <li>Database integration</li>
     <li>Monthly reporting</li>
     <li>User authentication</li>
